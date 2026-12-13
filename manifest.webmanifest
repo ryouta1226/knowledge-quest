@@ -1,0 +1,14 @@
+{
+  "name": "KNOWLEDGE QUEST ― 知の冒険",
+  "short_name": "知の冒険",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#091529",
+  "theme_color": "#091529",
+  "icons": [
+    { "src": "192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
